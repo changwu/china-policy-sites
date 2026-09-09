@@ -13,6 +13,25 @@
 - [23个省、5个自治区和地级市](地级市.md)：23+5+294（地级市） = 322 （未完成）
 - [4个直辖市](直辖市.md)：4+86 = 92个，如果减去重庆的县，92-12 = 80（未完成）
 
+## 城市政务公开内容存档（镜像仓库）
+
+除上方"信息发布源"整理外，本项目还维护以下 **10 个公开仓库**：存放已抓取的各市政府门户"政务公开 / 信息公开"栏目 HTML 内容存档（含正文、索引与附件下载），可按链接直接访问：
+
+| 城市 | 仓库 | 存档说明 |
+|---|---|---|
+| 福州 | [fuzhou-policy-opening-html](https://github.com/changwu/fuzhou-policy-opening-html) | fuzhou.gov.cn 政务公开存档：108,387 篇文章正文 txt |
+| 泉州 | [quanzhou-policy-opening-html](https://github.com/changwu/quanzhou-policy-opening-html) | quanzhou.gov.cn 政务公开存档：90,750 篇文章正文 txt |
+| 漳州 | [zhangzhou-policy-opening-html](https://github.com/changwu/zhangzhou-policy-opening-html) | zhangzhou.gov.cn 政务公开存档：36,600 篇文章正文 txt |
+| 厦门 | [xiamen-policy-opening-html](https://github.com/changwu/xiamen-policy-opening-html) | xm.gov.cn/zwgk 存档：17,582 篇文章正文 txt |
+| 龙岩 | [longyan-policy-opening-html](https://github.com/changwu/longyan-policy-opening-html) | 龙岩主站 + xxgk 信息公开平台合并存档：151,993 个文件 |
+| 平潭 | [pingtan-policy-opening-html](https://github.com/changwu/pingtan-policy-opening-html) | 平潭综合实验区政府门户政务公开网页存档 |
+| 三明 | [sanming-policy-opening-html](https://github.com/changwu/sanming-policy-opening-html) | sanming 市政府政务公开存档 |
+| 南平 | [nanping-policy-opening-html](https://github.com/changwu/nanping-policy-opening-html) | 南平市人民政府网站政务公开存档 |
+| 莆田 | [putian-policy-opening-html](https://github.com/changwu/putian-policy-opening-html) | 莆田市人民政府门户政务公开/信息公开存档 |
+| 南京 | [nanjing-policy-opening-html](https://github.com/changwu/nanjing-policy-opening-html) | nanjing.gov.cn/xxgkn 信息公开栏目镜像：63 栏目、7,169 篇正文 |
+
+> 提示：单文件超过平台上限（100MB）的附件不入库，各仓库以 `_filtered_over_*.txt` 记录清单；福州/泉州/漳州/厦门等仓库另有 >25MB 过滤记录。
+
 
 ## 项目进展
 
